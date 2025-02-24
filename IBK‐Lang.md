@@ -8,7 +8,7 @@ Very simple. Indentation is optional. Example:
 ```
 init
 meta
-    page.title "testing"
+    meta.title "testing"
 meta.end
 content
     heading1 "Hello"
@@ -43,7 +43,7 @@ This compiles to
 <h1>Testing</h1><h1>Ibikei</h1>
 ```
 
-### :white_check__mark: Instead, do this:
+### :white_check_mark: Instead, do this:
 
 ```
 heading1 "Testing Ibikei"
@@ -102,14 +102,14 @@ Description: This is the start of the section that defines how the page should b
 
 Performs as: Writes "`<meta (arguments)>`" to file, with (arguments) being what comes after
 
-### ``meta.m``
-HTML equivalent tag: ``<title>(arguments</title>``
+### ``meta.title``
+HTML equivalent tag: ``<title>(arguments)</title>``
 
 Accepts arguments?: Yes, 1
 
-Description: This is the start of the section that defines how the page should behave. (Includes page title, external links or references, additional meta)
+Sets the title of the file
 
-Performs as: Writes "`<title>(arguments</title>`" to file, with (arguments) being what comes after
+Performs as: Writes "`<title>(arguments)</title>`" to file, with (arguments) being what comes after
 
 ### ``content``
 HTML equivalent tag: ``<body>``
@@ -131,15 +131,19 @@ HTML equivalent tag: ``<p>(argument)</p>``
 
 Accepts arguments?: Yes, 1
 
-### ``con``
+### ``container``
 HTML equivalent tag: ``<div (argument)>``
 
 Accepts arguments?: Optional, 1
 
-### ``con.end``
+:warning: ``con`` works as an alias for ``container`` but is confusing for newcomers, so it might be confused with ``content``. Use of ``container`` is advised 
+
+### ``container.end``
 HTML equivalent tag: ``</div>``
 
 Accepts arguments?: No
+
+:warning: ``con`` works as an alias for ``container`` but is confusing for newcomers, so it might be confused with ``content``. Use of ``container`` is advised
 
 ### ``center``
 HTML equivalent tag: ``<center>``
@@ -151,12 +155,16 @@ HTML equivalent tag: ``</center>``
 
 Accepts arguments?: No
 
-### ``hlink``
+### ``hyperlink``/``hlink``
 HTML equivalent tag: ``<a (argument1)>(argument2)</a>``
 
 Accepts arguments?: Yes, 2
 
-Syntax: hlink "(attributes)" "(text)"
+Syntax: hyperlink "(attributes)" "(text)"
+
+Also Syntax: hlink "(attributes)" "(text)"
+
+:warning: ``hlink`` will still be supported, but for more code clarity (which is one of the points of IBK-Lang), use of ``hyperlink`` is advised 
 
 ### ``code``
 HTML equivalent tag: ``<code>(argument)</code>``
