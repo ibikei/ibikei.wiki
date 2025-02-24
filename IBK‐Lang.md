@@ -13,7 +13,7 @@ meta.end
 content
     heading1 "Hello"
     paragraph "Haii :3"
-    hlink "href=google.com" "Click here to go to google"
+    hyperlink "href=google.com" "Click here to go to google"
 content.end
 ```
 This compiles to:
