@@ -1,4 +1,4 @@
-# IBK-Lang
+# IBK-Lang 0.3
 Simple markup language. Technically a superset of Bash.
 
 ## Syntax
@@ -107,9 +107,18 @@ HTML equivalent tag: ``<title>(arguments)</title>``
 
 Accepts arguments?: Yes, 1
 
-Sets the title of the file
+Description: Sets the title of the file
 
 Performs as: Writes "`<title>(arguments)</title>`" to file, with (arguments) being what comes after
+
+### ``css``
+HTML equivalent tag: ``<link rel=stylesheet href=(argument)>``
+
+Accepts arguments?: Yes, 1
+
+Description: Loads a .css stylesheet
+
+Performs as: Writes "`<link rel=stylesheet href=(argument)>`" to file, with (arguments) being what comes inside of it.
 
 ### ``content``
 HTML equivalent tag: ``<body>``
@@ -182,3 +191,13 @@ Note: This is for when you just want to put in pure text in the target HTML file
 HTML equivalent tag: ``<input (argument)>``
 
 Accepts arguments?: Yes, 1
+
+### ``html``
+HTML equivalent tag: ``<html (argument)>``
+
+Accepts arguments?: Yes, 1
+
+### ``html.end``
+HTML equivalent tag: ``</html>``
+
+Accepts arguments?: No
