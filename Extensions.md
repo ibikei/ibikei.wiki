@@ -45,7 +45,14 @@ Instead you want to modify the function of the existing keywords?
 ```
 
 ## Loading
-Want to load the extension? Run ibikei as the following:
+Want to load the extension? You can either:
+
+1. Run ibikei as the following:
 ```bash
-IBK_EXT="/path/to/extension" ibikei.sh input.ibkx output.(file format)
+IBK_EXT="/path/to/extension.ibke" ibikei.sh input.ibkx output.html
+```
+
+2. or load the extension inside of the .ibkx if in a folder
+```bash
+source "/path/to/extension.ibke"
 ```
